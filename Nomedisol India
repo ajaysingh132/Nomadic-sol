@@ -1,1 +1,243 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nomadic Soul India — Towards Recognition of Nomadic Scheduled Tribes (NST)</title>
+  <meta name="author" content="Ajay Singh Chouhan">
+  <meta name="description" content="A participatory, living constitutional manuscript advocating recognition of Nomadic Scheduled Tribes (NST) in India, integrating communal agency and human + AI collaboration.">
+  <style>
+    body { margin: 0; padding: 1.25rem; font-family: Georgia, "Noto Serif", "Noto Serif Devanagari", serif; line-height: 1.6; color: #222; background: #fff; }
+    main { max-width: 760px; margin: auto; }
+    h1, h2, h3 { font-family: "Noto Serif", Georgia, serif; margin: 1.2rem 0 0.6rem; line-height: 1.25; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; border-bottom: 1px solid #eee; padding-bottom: 0.25rem; }
+    h3 { font-size: 1.18rem; color: #444; }
+    p, li { font-size: 1rem; }
+    .small { font-size: 0.94rem; color: #555; }
+    .divider { margin: 1.6rem 0; border-top: 1px solid #eee; }
+    nav.toc ul { list-style: none; padding: 0; }
+    nav.toc li { margin: 0.4rem 0; }
+    .page-break { page-break-before: always; break-before: page; margin-top: 2rem; }
+    .quote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid #ddd; color: #444; }
+    .letter-block { border: 1px solid #ddd; padding: 1rem; border-radius: 6px; background: #fafafa; }
+    .hi { font-family: "Noto Serif Devanagari", "Nirmala UI", serif; }
+    .en { font-family: "Noto Serif", Georgia, serif; }
+    .spacer { height: 1rem; }
+  </style>
+</head>
+<body>
+<main>
 
+  <!-- Title page -->
+  <header>
+    <h1 class="en">Nomadic Soul India</h1>
+    <h3 class="en">Towards Recognition of Nomadic Scheduled Tribes (NST)</h3>
+    <p class="small">Author: Ajay Singh Chouhan<br>
+      Publisher: GBSB4U Multipurpose Projects Platform (Self-Published via KDP)<br>
+      Location: Bhopal, Madhya Pradesh<br>
+      Email: info@gbsb.in | Mobile: 8839365969
+    </p>
+    <div class="divider"></div>
+  </header>
+
+  <!-- Copyright -->
+  <section>
+    <h2>Copyright</h2>
+    <p>© 2025 Ajay Singh Chouhan. All rights reserved. Published by GBSB4U Multipurpose Projects Platform.</p>
+    <p class="small">Human + AI Collaborative Partnership (ChatGPT + Copilot explicitly credited) is integral to this participatory manuscript and publishing workflow.</p>
+  </section>
+
+  <!-- Dedication -->
+  <section class="page-break">
+    <h2>Dedication</h2>
+    <p class="hi">भारत के घुमंतू समुदायों को समर्पित — जिनकी स्मृति, श्रम और आत्मा इस जीवित संविधान को दिशा देती है।</p>
+    <p>To the nomadic communities of India, whose spirit, work, and memory guide this living constitution.</p>
+  </section>
+
+  <!-- Acknowledgements -->
+  <section class="page-break">
+    <h2>Acknowledgements</h2>
+    <p>Deep gratitude to community elders, field researchers, educators, and readers whose critique and care shaped this manuscript into a participatory document.</p>
+    <p class="small">Acknowledging explicit Human + AI partnership across the workflow, honoring transparency, dignity, and communal agency.</p>
+  </section>
+
+  <!-- Preface -->
+  <section class="page-break">
+    <h2>Preface</h2>
+    <p class="hi">यह पांडुलिपि एक जीवित, सहभागी प्रयास है — जहाँ पाठक, शोधकर्ता और समुदाय मिलकर समानता, गरिमा और स्वतंत्रता के मूल्यों को व्यवहार में उतारते हैं। एनएसटी की मान्यता केवल एक वर्गीकरण नहीं, बल्कि सम्बन्धों, स्मृतियों और अधिकारों का पुनर्संयोजन है।</p>
+    <p>Nomadic Soul India invites readers into a practice: to see recognition not as a label, but as a relational ethic that restores dignity and enables agency for communities historically made invisible.</p>
+    <p class="quote">Equality, dignity, and freedom are not gifts from power; they are practices of relationship and memory.</p>
+  </section>
+
+  <!-- Table of contents -->
+  <section class="page-break">
+    <h2>Table of contents</h2>
+    <nav class="toc">
+      <ul>
+        <li><a href="#ch1">Nomadic identity in Indian civilization</a></li>
+        <li><a href="#ch2">Historical roots of nomadic communities</a></li>
+        <li><a href="#ch3">Social and economic challenges</a></li>
+        <li><a href="#ch4">Constitutional gaps in SC/ST/OBC/DNT lists</a></li>
+        <li><a href="#ch5">The Vision of NST (Nomadic Scheduled Tribe)</a></li>
+        <li><a href="#ch6">Case studies of 51+ communities</a></li>
+        <li><a href="#ch7">Educational and welfare needs</a></li>
+        <li><a href="#ch8">Housing and mobility rights</a></li>
+        <li><a href="#ch9">Role of social justice leaders</a></li>
+        <li><a href="#ch10">Towards a self-reliant human</a></li>
+        <li><a href="#ch11">Participatory constitutional design</a></li>
+        <li><a href="#ch12">Nomadic Soul as a living constitution</a></li>
+        <li><a href="#proposal">NST proposal memorandum (Hindi + English)</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#refs">References</a></li>
+        <li><a href="#author">Author sketch</a></li>
+        <li><a href="#reflection">Reader reflection pages</a></li>
+      </ul>
+    </nav>
+  </section>
+
+  <!-- Chapters -->
+  <section id="ch1" class="page-break">
+    <h2>Nomadic identity in Indian civilization</h2>
+    <p>Nomadism in the subcontinent is interwoven with craft, trade, pastoral movement, and ritual knowledge. Identity here is not fixed by territory alone, but by relations — with land, seasons, animals, and people. Recognition begins by listening to these relations as living archives rather than problems to be solved.</p>
+    <p class="hi">भारतीय सभ्यता में घुमंतू जीवन शिल्प, व्यापार, पशुपालन और ऋतु-चक्र से जुड़ा सम्बन्ध है। पहचान भूमि से उतनी ही है जितनी सम्बन्धों से; और मान्यता का आरम्भ समुदायों की जीवित कथाओं को सुनने से होता है।</p>
+  </section>
+
+  <section id="ch2" class="page-break">
+    <h2>Historical roots of nomadic communities</h2>
+    <p>Across regions, itinerant groups have served as carriers of skills, songs, healing practices, and mobile economies. Their movement enabled exchange beyond rigid borders, yet archives often rendered them marginal. This manuscript reframes mobility as a civic resource, not a deficit.</p>
+    <p class="hi">इतिहास में घुमंतू समूहों ने कौशल, गीत, उपचार और गतिशील अर्थतंत्र को आगे बढ़ाया। उनकी गतिशीलता सीमाओं के बीच संवाद का सेतु रही है; दस्तावेज़ीकरण में हाशिए पर होने के बावजूद, यह पांडुलिपि गतिशीलता को नागरिक संसाधन के रूप में स्थापित करती है।</p>
+  </section>
+
+  <section id="ch3" class="page-break">
+    <h2>Social and economic challenges</h2>
+    <p>Barriers include identification, access to services, schooling continuity, and livelihood security. Policy frames designed for sedentary life often miss mobile realities, leading to exclusion. Addressing these requires flexible delivery, mobile documentation, and respect for movement.</p>
+    <p class="hi">चुनौतियाँ — पहचान दस्तावेज़, सेवाओं तक पहुँच, शिक्षा की निरंतरता और आजीविका सुरक्षा। स्थायी जीवन के लिए बने ढाँचे अक्सर गतिशील समुदायों की वास्तविकताओं को नहीं पकड़ पाते। समाधान है लचीला वितरण, मोबाइल दस्तावेज़ीकरण और गतिशीलता के प्रति सम्मान।</p>
+  </section>
+
+  <section id="ch4" class="page-break">
+    <h2>Constitutional gaps in SC/ST/OBC/DNT lists</h2>
+    <p>Existing classifications, while vital, leave gaps for groups that do not fit static residence or occupational markers. Recognition frameworks must evolve to reflect mobility, relational livelihoods, and community self-identification processes.</p>
+    <p class="hi">वर्तमान वर्गीकरण (SC/ST/OBC/DNT) आवश्यक हैं, परन्तु स्थायी आवास/पेशा आधारित मानकों में कई घुमंतू समूह छूट जाते हैं। मान्यता के ढाँचे को गतिशील आजीविका, सम्बन्ध-आधारित पहचान और सामुदायिक आत्म-पहचान को शामिल करना होगा।</p>
+  </section>
+
+  <section id="ch5" class="page-break">
+    <h2>The Vision of NST (Nomadic Scheduled Tribe)</h2>
+    <p>NST envisions recognition that centers dignity, agency, and continuity of mobile life. It proposes criteria that value movement, relational economies, and cultural stewardship — enabling access without forcing sedentarization.</p>
+    <p class="hi">एनएसटी का दृष्टि: गरिमा, एजेंसी और गतिशील जीवन की निरंतरता को मान्यता का केन्द्र बनाना। मानदंड — गतिशीलता, सम्बन्ध-आधारित अर्थतंत्र और सांस्कृतिक संरक्षण — ताकि पहुँच बने पर स्थायीकरण का दबाव न हो।</p>
+  </section>
+
+  <section id="ch6" class="page-break">
+    <h2>Case studies of 51+ communities</h2>
+    <p>[Insert your documented case studies: region, livelihoods, barriers, local solutions, community voices.]</p>
+    <p class="hi">[अपने केस स्टडी जोड़ें: क्षेत्र, आजीविका, बाधाएँ, स्थानीय समाधान, समुदाय की आवाज़ें।]</p>
+  </section>
+
+  <section id="ch7" class="page-break">
+    <h2>Educational and welfare needs</h2>
+    <p>Design learning that moves: modular curricula, mobile schools, bridge programs, and recognition of informal skills. Welfare delivery should be portable, with ID systems that travel with people.</p>
+    <p class="hi">चलती शिक्षा का डिज़ाइन: मॉड्यूलर पाठ्यक्रम, मोबाइल स्कूल, ब्रिज प्रोग्राम और अनौपचारिक कौशल की मान्यता। कल्याण वितरण पोर्टेबल हो, और पहचान प्रणालियाँ लोगों के साथ चलें।</p>
+  </section>
+
+  <section id="ch8" class="page-break">
+    <h2>Housing and mobility rights</h2>
+    <p>Secure resting places, seasonal permits, and safe transit corridors are basic rights for mobile communities. Policy must protect the right to move and the right to pause.</p>
+    <p class="hi">सुरक्षित ठहराव स्थल, मौसमी अनुमति और सुरक्षित ट्रांज़िट कॉरिडोर — गतिशील समुदायों के मूल अधिकार। नीति को “चलने का अधिकार” और “ठहरने का अधिकार” दोनों की रक्षा करनी चाहिए।</p>
+  </section>
+
+  <section id="ch9" class="page-break">
+    <h2>Role of social justice leaders</h2>
+    <p>Leadership is relational: listening, co-designing, and sharing accountability. The NST movement invites leaders to build with communities, not for them.</p>
+    <p class="hi">नेतृत्व सम्बन्धों का अभ्यास है: सुनना, सह-डिज़ाइन करना और साझा उत्तरदायित्व। एनएसटी आंदोलन नेतृत्व को समुदायों के साथ — न कि उनके लिए — निर्माण का आमंत्रण देता है।</p>
+  </section>
+
+  <section id="ch10" class="page-break">
+    <h2>Towards a self-reliant human</h2>
+    <p>Self-reliance grows through access, recognition, and cooperative economies. It honors craft, restores choice, and builds interdependence without domination.</p>
+    <p class="hi">आत्म-निर्भरता पहुँच, मान्यता और सहयोगी अर्थतंत्र से बढ़ती है। यह शिल्प का सम्मान करती है, विकल्प लौटाती है और वर्चस्व के बिना परस्पर निर्भरता बनाती है।</p>
+  </section>
+
+  <section id="ch11" class="page-break">
+    <h2>Participatory constitutional design</h2>
+    <p>Design with critique: publish drafts, invite reader letters, track commitments, and revise openly. A living constitution breathes through dialogue.</p>
+    <p class="hi">सहभागी संविधान-डिज़ाइन: मसौदे प्रकाशित करें, पाठक-पत्र आमंत्रित करें, प्रतिबद्धताएँ ट्रैक करें और खुले सुधार करें। जीवित संविधान संवाद से सांस लेता है।</p>
+  </section>
+
+  <section id="ch12" class="page-break">
+    <h2>Nomadic Soul as a living constitution</h2>
+    <p>Nomadic Soul India is not a static book; it is a ritual of memory and agency. Each reader becomes a participant, each letter a step in collective recognition.</p>
+    <p class="hi">नोमैडिक सोल इंडिया स्थिर पुस्तक नहीं, स्मृति और एजेंसी का संस्कार है। हर पाठक सहभागी है; हर पत्र सामूहिक मान्यता की एक सीढ़ी।</p>
+  </section>
+
+  <!-- NST proposal memorandum -->
+  <section id="proposal" class="page-break">
+    <h2>NST proposal memorandum (Hindi + English)</h2>
+
+    <h3 class="hi">एनएसटी मान्यता प्रस्ताव पत्र (हिंदी)</h3>
+    <div class="letter-block">
+      <p class="hi">मान्यवर, [विभाग/अधिकारी का नाम],</p>
+      <p class="hi"><strong>विषय:</strong> भारत में घुमंतू समुदायों के लिए Nomadic Scheduled Tribes (NST) की मान्यता हेतु प्रस्तुति।</p>
+      <p class="hi">सादर निवेदन है कि घुमंतू समुदायों के जीवन, आजीविका और गतिशीलता की निरंतरता को ध्यान में रखते हुए, एनएसटी मान्यता के मानदंड निम्न प्रकार से प्रस्तावित किए जाते हैं: [यहाँ अपने बिंदु जोड़ें — पहचान/दस्तावेज़, कल्याण वितरण, शिक्षा, आवास/ठहराव, गतिशील अधिकार]</p>
+      <p class="hi">कृपया इस पत्र के साथ संलग्न समुदाय-आधारित केस स्टडी, पाठक-पत्र और सहभागी सुझावों पर विचार करें।</p>
+      <p class="hi small">पाठक यूनिक आईडी: <strong>[NST-UID-XXXX]</strong> | तिथि: [DD/MM/YYYY]</p>
+    </div>
+
+    <h3 class="en">NST recognition memorandum (English)</h3>
+    <div class="letter-block">
+      <p>Respected [Department/Officer],</p>
+      <p><strong>Subject:</strong> Submission for recognition of Nomadic Scheduled Tribes (NST) in India.</p>
+      <p>We submit recognition criteria centering dignity, mobility, and access: [Insert points — portable IDs, flexible welfare delivery, mobile education, safe resting places, protection of movement and pause]. Please consider attached community case studies, reader letters, and participatory recommendations.</p>
+      <p class="small">Reader Unique ID: <strong>[NST-UID-XXXX]</strong> | Date: [DD/MM/YYYY]</p>
+    </div>
+  </section>
+
+  <!-- Glossary -->
+  <section id="glossary" class="page-break">
+    <h2>Glossary</h2>
+    <ul>
+      <li><strong>NST:</strong> Nomadic Scheduled Tribe — a proposed recognition framework centering mobile livelihoods.</li>
+      <li><strong>Participatory design:</strong> Co-creating policies and texts with community critique and iteration.</li>
+      <li><strong>Portable ID:</strong> Identity documents designed to travel with people across regions.</li>
+      <li><strong>Mobile welfare:</strong> Service delivery systems adaptable to movement and seasonality.</li>
+    </ul>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" class="page-break">
+    <h2>Notes</h2>
+    <p>[Add clarifying notes, methods, and field observations relevant to case studies and proposals.]</p>
+  </section>
+
+  <!-- References -->
+  <section id="refs" class="page-break">
+    <h2>References</h2>
+    <p>[Insert your bibliographic references and source list here.]</p>
+  </section>
+
+  <!-- Author sketch -->
+  <section id="author" class="page-break">
+    <h2>Author sketch</h2>
+    <p>Ajay Singh Chouhan — constitutional educational publisher and workflow architect; founder at GBSB4U Multipurpose Projects Platform. He advances a living ‘Indian Family Constitution’ rooted in Indian tradition, communal agency, and participatory design, with explicit Human + AI partnership in publishing.</p>
+  </section>
+
+  <!-- Reader reflection pages -->
+  <section id="reflection" class="page-break">
+    <h2>Reader reflection pages</h2>
+    <p class="small">Use these pages to write your reflections, suggestions, and commitments as a participant in the NST movement.</p>
+    <p>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+    <p>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+    <p>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+    <div class="spacer"></div>
+    <p>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+    <p>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="divider">
+    <p class="small">This manuscript is part of a participatory publishing workflow. Royalties support NST movement activities with transparent tracking via GBSB4U.</p>
+  </footer>
+
+</main>
+</body>
+</html>
